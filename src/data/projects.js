@@ -1573,6 +1573,56 @@ const projects = [
   // ─────────────── #62 ───────────────
   {
     id: 62,
+    image: "/Images/Project---83.jpeg",
+    category: "AUDITORIUM · ARCHITECTURE",
+    title: "Upazila Parishad Campus Auditorium",
+    description: "This 3D design presents a modern architectural style for the Upazila Parishad Campus Auditorium, featuring a spacious interior with state-of-the-art acoustics, seating arrangements, and stage design, providing a versatile venue for various events and performances.",
+    location: "Boda, Panchagarh",
+    year: "2024",
+
+    // ↓ SAMPLE DETAILS (popup) - replace with real information
+    status: "Completed",
+    client: "Upazila Parishad Boda, Panchagarh",
+    area: "Approx. 3,000 sq ft",
+    floors: "G + 2",
+    style: "Modern Contemporary",
+    structure: "RCC frame with brick infill walls",
+    duration: "8 months",
+    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
+    overview: "This project is a modern auditorium design that provides a spacious and versatile venue for various events and performances, featuring state-of-the-art acoustics and seating arrangements.",
+    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
+    features: ["N/A"],
+    tools: ["AutoCAD", "3ds Max"],
+    images: [],
+  },
+  // ─────────────── #63 ───────────────
+  {
+    id: 63,
+    image: "/Images/Project---82.jpeg",
+    category: "SKETCH · ARCHITECTURE",
+    title: "Boda Upazila Parishad Sketch Map",
+    description: "This 3D design presents a modern architectural style for the Boda Upazila Parishad Sketch Map, featuring a detailed layout of the campus with key landmarks, pathways, and facilities, providing a comprehensive overview of the area for visitors and stakeholders.",
+    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
+    year: "2024",
+
+    // ↓ SAMPLE DETAILS (popup) - replace with real information
+    status: "Completed",
+    client: "Upazila Parishad Boda, Panchagarh",
+    area: "Approx. 3,000 sq ft",
+    floors: "G + 2",
+    style: "Modern Contemporary",
+    structure: "RCC frame with brick infill walls",
+    duration: "8 months",
+    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
+    overview: "This project is a modern sketch map design that provides a detailed layout of the Boda Upazila Parishad campus, highlighting key landmarks, pathways, and facilities for visitors and stakeholders.",
+    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
+    features: ["N/A"],
+    tools: ["AutoCAD", "3ds Max"],
+    images: [],
+  },
+  // ─────────────── #64 ───────────────
+  {
+    id: 64,
     image: "/Images/Project---19.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
@@ -1595,9 +1645,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #63 ───────────────
+  // ─────────────── #65 ───────────────
   {
-    id: 63,
+    id: 65,
     image: "/Images/Project---65.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo",
@@ -1620,9 +1670,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #64 ───────────────
+  // ─────────────── #66 ───────────────
   {
-    id: 62,
+    id: 66,
     image: "/Images/Project---66.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
@@ -1645,9 +1695,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #64 ───────────────
+  // ─────────────── #67 ───────────────
   {
-    id: 64,
+    id: 67,
     image: "/Images/Project---68.jpeg",
     category: "MOSQUE· ARCHITECTURE",
     title: "Nurani Jame Mosjid",
@@ -1670,9 +1720,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #65 ───────────────
+  // ─────────────── #68 ───────────────
   {
-    id: 65,
+    id: 68,
     image: "/Images/Project---69.jpeg",
     category: "EIDGA · ARCHITECTURE",
     title: "Samserpara Nagar Bel Toly Eidga Years",
@@ -1695,9 +1745,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #66 ───────────────
+  // ─────────────── #69 ───────────────
   {
-    id: 66,
+    id: 69,
     image: "/Images/Project---70.jpeg",
     category: "SCHOOL · ARCHITECTURE",
     title: "Bir Muktijoddha Akramul Haque Model School",
@@ -1720,9 +1770,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #67 ───────────────
+  // ─────────────── #70 ───────────────
   {
-    id: 67,
+    id: 70,
     image: "/Images/Project---71.jpeg",
     category: "MOSQUE · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
@@ -1745,9 +1795,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #68 ───────────────
+  // ─────────────── #71 ───────────────
   {
-    id: 68,
+    id: 71,
     image: "/Images/Project---72.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Modern House of Ex Upazila Chairman Boda,Panchagarh",
@@ -1770,10 +1820,10 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #69 ───────────────
+  // ─────────────── #72 ───────────────
   {
-    id: 69,
-    image: "/Images/Project---73.jpeg",
+    id: 72,
+    image: "/Images/Project---75.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Sayed Ali House",
     description: "This 3D design presents a modern residential house with a spacious layout, large windows for natural light, and a landscaped garden, combining contemporary design with functional living spaces.",
@@ -1795,9 +1845,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #70 ───────────────
+  // ─────────────── #73 ───────────────
   {
-    id: 70,
+    id: 73,
     image: "/Images/Project---74.jpeg",
     category: "MEMORIAL · ARCHITECTURE",
     title: "Bamonhat High School Shohid Minar",
@@ -1820,9 +1870,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #71 ───────────────
+  // ─────────────── #74 ───────────────
   {
-    id: 71,
+    id: 74,
     image: "/Images/Project---75.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Modern Residential House ",
@@ -1845,9 +1895,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #72 ───────────────
+  // ─────────────── #75 ───────────────
   {
-    id: 72,
+    id: 75,
     image: "/Images/Project---76.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Rasel Plaza ",
@@ -1870,9 +1920,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #73 ───────────────
+  // ─────────────── #76 ───────────────
   {
-    id: 73,
+    id: 76,
     image: "/Images/Project---77.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Asekur Complex",
@@ -1895,9 +1945,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #74 ───────────────
+  // ─────────────── #77 ───────────────
   {
-    id: 74,
+    id: 77,
     image: "/Images/Project---78.jpeg",
     category: "SCHOOL · ARCHITECTURE",
     title: "Vabnaganj Bazar MOdel School",
@@ -1920,9 +1970,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #75 ───────────────
+  // ─────────────── #78 ───────────────
   {
-    id: 75,
+    id: 78,
     image: "/Images/Project---79.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Md Idrish Ali Complex",
@@ -1945,9 +1995,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #76 ───────────────
+  // ─────────────── #79 ───────────────
   {
-    id: 76,
+    id: 79,
     image: "/Images/Project---80.jpeg",
     category: "MOSQUE · ARCHITECTURE",
     title: "Choknakra Uttor Para Ahle Hadith Jame Mosjid",
@@ -1970,9 +2020,9 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #77 ───────────────
+  // ─────────────── #80 ───────────────
   {
-    id: 77,
+    id: 80,
     image: "/Images/Project---81.jpeg",
     category: "RESIDENTIAL · ARCHITECTURE",
     title: "Ayman Cottage",
@@ -1995,85 +2045,10 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #78 ───────────────
-  {
-    id: 78,
-    image: "/Images/Project---21.jpeg",
-    category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
-    title: "Organization of Youth Sornali Projonmo ",
-    description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
-    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
-    year: "2024",
-
-    // ↓ SAMPLE DETAILS (popup) - replace with real information
-    status: "Completed",
-    client: "Client / owner name",
-    area: "Approx. 3,000 sq ft",
-    floors: "G + 2",
-    style: "Modern Contemporary",
-    structure: "RCC frame with brick infill walls",
-    duration: "8 months",
-    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
-    overview: "Write a short paragraph about this project: the idea, the layout and what makes it special.",
-    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
-    features: ["N/A"],
-    tools: ["AutoCAD", "3ds Max"],
-    images: [],
-  },
-  // ─────────────── #79 ───────────────
-  {
-    id: 79,
-    image: "/Images/Project---22.jpeg",
-    category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
-    title: "Organization of Youth Sornali Projonmo ",
-    description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
-    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
-    year: "2024",
-
-    // ↓ SAMPLE DETAILS (popup) - replace with real information
-    status: "Completed",
-    client: "Client / owner name",
-    area: "Approx. 3,000 sq ft",
-    floors: "G + 2",
-    style: "Modern Contemporary",
-    structure: "RCC frame with brick infill walls",
-    duration: "8 months",
-    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
-    overview: "Write a short paragraph about this project: the idea, the layout and what makes it special.",
-    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
-    features: ["N/A"],
-    tools: ["AutoCAD", "3ds Max"],
-    images: [],
-  },
-  // ─────────────── #80 ───────────────
-  {
-    id: 80,
-    image: "/Images/Project---23.jpeg",
-    category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
-    title: "Organization of Youth Sornali Projonmo ",
-    description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
-    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
-    year: "2024",
-
-    // ↓ SAMPLE DETAILS (popup) - replace with real information
-    status: "Completed",
-    client: "Client / owner name",
-    area: "Approx. 3,000 sq ft",
-    floors: "G + 2",
-    style: "Modern Contemporary",
-    structure: "RCC frame with brick infill walls",
-    duration: "8 months",
-    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
-    overview: "Write a short paragraph about this project: the idea, the layout and what makes it special.",
-    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
-    features: ["N/A"],
-    tools: ["AutoCAD", "3ds Max"],
-    images: [],
-  },
   // ─────────────── #81 ───────────────
   {
     id: 81,
-    image: "/Images/Project---24.jpeg",
+    image: "/Images/Project---21.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2098,7 +2073,7 @@ const projects = [
   // ─────────────── #82 ───────────────
   {
     id: 82,
-    image: "/Images/Project---25.jpeg",
+    image: "/Images/Project---22.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2123,7 +2098,7 @@ const projects = [
   // ─────────────── #83 ───────────────
   {
     id: 83,
-    image: "/Images/Project---26.jpeg",
+    image: "/Images/Project---23.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2148,7 +2123,7 @@ const projects = [
   // ─────────────── #84 ───────────────
   {
     id: 84,
-    image: "/Images/Project---27.jpeg",
+    image: "/Images/Project---24.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2173,7 +2148,7 @@ const projects = [
   // ─────────────── #85 ───────────────
   {
     id: 85,
-    image: "/Images/Project---28.jpeg",
+    image: "/Images/Project---25.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2198,7 +2173,7 @@ const projects = [
   // ─────────────── #86 ───────────────
   {
     id: 86,
-    image: "/Images/Project---29.jpeg",
+    image: "/Images/Project---26.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2223,7 +2198,7 @@ const projects = [
   // ─────────────── #87 ───────────────
   {
     id: 87,
-    image: "/Images/Project---30.jpeg",
+    image: "/Images/Project---27.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2248,7 +2223,7 @@ const projects = [
   // ─────────────── #88 ───────────────
   {
     id: 88,
-    image: "/Images/Project---31.jpeg",
+    image: "/Images/Project---28.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2273,7 +2248,7 @@ const projects = [
   // ─────────────── #89 ───────────────
   {
     id: 89,
-    image: "/Images/Project---32.jpeg",
+    image: "/Images/Project---29.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2298,7 +2273,7 @@ const projects = [
   // ─────────────── #90 ───────────────
   {
     id: 90,
-    image: "/Images/Project---33.jpeg",
+    image: "/Images/Project---30.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2323,7 +2298,7 @@ const projects = [
   // ─────────────── #91 ───────────────
   {
     id: 91,
-    image: "/Images/Project---34.jpeg",
+    image: "/Images/Project---31.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2345,10 +2320,10 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #92──────────────
+  // ─────────────── #92 ───────────────
   {
     id: 92,
-    image: "/Images/Project---35.jpeg",
+    image: "/Images/Project---32.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2373,7 +2348,7 @@ const projects = [
   // ─────────────── #93 ───────────────
   {
     id: 93,
-    image: "/Images/Project---47.jpeg",
+    image: "/Images/Project---33.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2398,7 +2373,7 @@ const projects = [
   // ─────────────── #94 ───────────────
   {
     id: 94,
-    image: "/Images/Project---36.jpeg",
+    image: "/Images/Project---34.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2420,10 +2395,10 @@ const projects = [
     tools: ["AutoCAD", "3ds Max"],
     images: [],
   },
-  // ─────────────── #95 ───────────────
+  // ─────────────── #95──────────────
   {
     id: 95,
-    image: "/Images/Project---37.jpeg",
+    image: "/Images/Project---35.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2448,7 +2423,7 @@ const projects = [
   // ─────────────── #96 ───────────────
   {
     id: 96,
-    image: "/Images/Project---38.jpeg",
+    image: "/Images/Project---47.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2473,7 +2448,7 @@ const projects = [
   // ─────────────── #97 ───────────────
   {
     id: 97,
-    image: "/Images/Project---39.jpeg",
+    image: "/Images/Project---36.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2498,7 +2473,7 @@ const projects = [
   // ─────────────── #98 ───────────────
   {
     id: 98,
-    image: "/Images/Project---40.jpeg",
+    image: "/Images/Project---37.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2523,7 +2498,7 @@ const projects = [
   // ─────────────── #99 ───────────────
   {
     id: 99,
-    image: "/Images/Project---41.jpeg",
+    image: "/Images/Project---38.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2548,7 +2523,7 @@ const projects = [
   // ─────────────── #100 ───────────────
   {
     id: 100,
-    image: "/Images/Project---42.jpeg",
+    image: "/Images/Project---39.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2573,7 +2548,7 @@ const projects = [
   // ─────────────── #101 ───────────────
   {
     id: 101,
-    image: "/Images/Project---43.jpeg",
+    image: "/Images/Project---40.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2598,7 +2573,7 @@ const projects = [
   // ─────────────── #102 ───────────────
   {
     id: 102,
-    image: "/Images/Project---44.jpeg",
+    image: "/Images/Project---41.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2623,7 +2598,7 @@ const projects = [
   // ─────────────── #103 ───────────────
   {
     id: 103,
-    image: "/Images/Project---45.jpeg",
+    image: "/Images/Project---42.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
     description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
@@ -2648,6 +2623,81 @@ const projects = [
   // ─────────────── #104 ───────────────
   {
     id: 104,
+    image: "/Images/Project---43.jpeg",
+    category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
+    title: "Organization of Youth Sornali Projonmo ",
+    description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
+    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
+    year: "2024",
+
+    // ↓ SAMPLE DETAILS (popup) - replace with real information
+    status: "Completed",
+    client: "Client / owner name",
+    area: "Approx. 3,000 sq ft",
+    floors: "G + 2",
+    style: "Modern Contemporary",
+    structure: "RCC frame with brick infill walls",
+    duration: "8 months",
+    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
+    overview: "Write a short paragraph about this project: the idea, the layout and what makes it special.",
+    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
+    features: ["N/A"],
+    tools: ["AutoCAD", "3ds Max"],
+    images: [],
+  },
+  // ─────────────── #105 ───────────────
+  {
+    id: 105,
+    image: "/Images/Project---44.jpeg",
+    category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
+    title: "Organization of Youth Sornali Projonmo ",
+    description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
+    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
+    year: "2024",
+
+    // ↓ SAMPLE DETAILS (popup) - replace with real information
+    status: "Completed",
+    client: "Client / owner name",
+    area: "Approx. 3,000 sq ft",
+    floors: "G + 2",
+    style: "Modern Contemporary",
+    structure: "RCC frame with brick infill walls",
+    duration: "8 months",
+    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
+    overview: "Write a short paragraph about this project: the idea, the layout and what makes it special.",
+    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
+    features: ["N/A"],
+    tools: ["AutoCAD", "3ds Max"],
+    images: [],
+  },
+  // ─────────────── #106 ───────────────
+  {
+    id: 106,
+    image: "/Images/Project---45.jpeg",
+    category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
+    title: "Organization of Youth Sornali Projonmo ",
+    description: "This 3D design presents an open-air event stage and podium for Pathraj Government College, constructed with brick masonry, protective railings, and artistic backdrop elements set against a green campus landscape.",
+    location: "Vabnaganj Bajar, Pirganj, Thakurgaon",
+    year: "2024",
+
+    // ↓ SAMPLE DETAILS (popup) - replace with real information
+    status: "Completed",
+    client: "Client / owner name",
+    area: "Approx. 3,000 sq ft",
+    floors: "G + 2",
+    style: "Modern Contemporary",
+    structure: "RCC frame with brick infill walls",
+    duration: "8 months",
+    role: "Plan, Architural Drawing, 3D visualization, Estimated & Supervision",
+    overview: "Write a short paragraph about this project: the idea, the layout and what makes it special.",
+    materials: ["RCC", "Brick masonry", "Tiles", "Glass"],
+    features: ["N/A"],
+    tools: ["AutoCAD", "3ds Max"],
+    images: [],
+  },
+  // ─────────────── #107 ───────────────
+  {
+    id: 107,
     image: "/Images/Project---46.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
@@ -2671,9 +2721,9 @@ const projects = [
     images: [],
   },
 
-  // ─────────────── #105 ───────────────
+  // ─────────────── #108 ───────────────
   {
-    id: 105,
+    id: 108,
     image: "/Images/Project---18.jpeg",
     category: "OFFICE & RESIDENTIAL · ARCHITECTURE",
     title: "Organization of Youth Sornali Projonmo ",
