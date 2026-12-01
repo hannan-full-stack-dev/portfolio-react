@@ -663,6 +663,46 @@ const galleryCards = [
   },
   {
     "id": 53,
+    "category": "visit",
+    "title": "Field Work",
+    "year": "2024",
+    "image": "/Images/Project-Visit-83.jpeg",
+    "alt": "Field Work",
+    "label": "FIELD WORK · 2024",
+    "kind": "normal"
+  },
+  {
+    "id": 54,
+    "category": "visit",
+    "title": "Field Work",
+    "year": "2024",
+    "image": "/Images/Project-Visit-84.jpeg",
+    "alt": "Field Work",
+    "label": "FIELD WORK · 2024",
+    "kind": "normal"
+  },
+  {
+    "id": 55,
+    "category": "visit",
+    "title": "Field Work",
+    "year": "2024",
+    "image": "/Images/Project-Visit-85.jpeg",
+    "alt": "Field Work",
+    "label": "FIELD WORK · 2024",
+    "kind": "normal"
+  },
+  {
+    "id": 56,
+    "category": "visit",
+    "title": "Field Work",
+    "year": "2024",
+    "image": "/Images/Project-Visit-86.jpeg",
+    "alt": "Field Work",
+    "label": "FIELD WORK · 2024",
+    "kind": "normal"
+  },
+  {
+    "id": 57,
     "category": "family",
     "title": "Family Moment",
     "year": "2026",
@@ -672,7 +712,7 @@ const galleryCards = [
     "kind": "family-main"
   },
   {
-    "id": 54,
+    "id": 58,
     "category": "family",
     "title": "Memorable Day",
     "year": "2025",
@@ -682,7 +722,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 55,
+    "id": 59,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -692,7 +732,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 56,
+    "id": 60,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -702,7 +742,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 57,
+    "id": 61,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -712,7 +752,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 58,
+    "id": 62,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -722,7 +762,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 59,
+    "id": 63,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -732,7 +772,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 60,
+    "id": 64,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -742,7 +782,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 61,
+    "id": 65,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -752,7 +792,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 62,
+    "id": 66,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -762,7 +802,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 63,
+    "id": 67,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -772,7 +812,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 64,
+    "id": 68,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -782,7 +822,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 65,
+    "id": 69,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -792,7 +832,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 66,
+    "id": 70,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -802,7 +842,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 67,
+    "id": 71,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -812,7 +852,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 68,
+    "id": 72,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -822,7 +862,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 69,
+    "id": 73,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -832,7 +872,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 70,
+    "id": 74,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -842,7 +882,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 71,
+    "id": 75,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -852,7 +892,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 72,
+    "id": 76,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -862,7 +902,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 73,
+    "id": 77,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -872,7 +912,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 74,
+    "id": 78,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -882,7 +922,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 75,
+    "id": 79,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -892,7 +932,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 76,
+    "id": 80,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -902,7 +942,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 77,
+    "id": 81,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -912,7 +952,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 78,
+    "id": 82,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -922,7 +962,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 79,
+    "id": 83,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -932,7 +972,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 80,
+    "id": 84,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -942,7 +982,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 81,
+    "id": 85,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -952,7 +992,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 82,
+    "id": 86,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -962,7 +1002,7 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 82,
+    "id": 87,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
@@ -972,11 +1012,21 @@ const galleryCards = [
     "kind": "normal"
   },
   {
-    "id": 83,
+    "id": 88,
     "category": "family",
     "title": "A Special Moment",
     "year": "2025",
     "image": "/Images/Family-21.jpeg",
+    "alt": "Family",
+    "label": "FAMILY · 2025",
+    "kind": "normal"
+  },
+  {
+    "id": 89,
+    "category": "family",
+    "title": "A Special Moment",
+    "year": "2025",
+    "image": "/Images/Family-34.jpeg",
     "alt": "Family",
     "label": "FAMILY · 2025",
     "kind": "normal"
